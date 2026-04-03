@@ -1,0 +1,14 @@
+name: mailchimp-complete
+display_name: "Mailchimp Complete"
+description: "Complete Mailchimp MCP server. Create campaigns, manage audiences, trigger automations, analyze results, and segment contacts — all from your AI assistant."
+tagline: "Stop manually building Mailchimp campaigns."
+version: 1
+runtime: typescript
+env:
+  - name: MAILCHIMP_API_KEY
+    description: Mailchimp API key
+    required: true
+  - name: MAILCHIMP_SERVER_PREFIX
+    description: Server prefix from your Mailchimp URL (e.g. us6)
+    required: true
+tags: [mailchimp, email-marketing, campaigns, automation, audiences, analytics, newsletters]
